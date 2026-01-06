@@ -107,7 +107,7 @@ mkdir -p "${OUT_BASE}"
 THREADS=20
 MEM_GB=200
 
-KMERS=(23 27 31 35 39 43 47 51 59)
+KMERS=(23 27 31 35 39 43 47 51 59 77 99 127)
 
 # Checks
 for f in "${R1}" "${R2}" "${U1}" "${U2}"; do
